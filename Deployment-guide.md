@@ -37,6 +37,9 @@ DBS = {
         'raise_on_warnings': True
     }
 }
+
+
+STATIC_PAGES_XML = '<path_to_static_pages.xml>'
 ```
 
 Don't forget to change `<mysql_...>` to your data.
