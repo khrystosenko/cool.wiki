@@ -1,5 +1,3 @@
-## Deploying on Windows
-
 ### Development
 #### Install things
 1. Python2.7
