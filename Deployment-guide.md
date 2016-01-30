@@ -21,7 +21,9 @@
 2. `mysql -u <your_username> -p<your_password>`
 3. Execute following mysql commands:
     - `CREATE DATABASE roomit CHARACTER SET utf8 COLLATE utf8_bin;`
+    - `use roomit;`
     - `source CREATE_DB.sql;`
+    - `source INSERT_DATA.sql;`
 
 #### Configuring roomit 
 `cd` to `<project_root>/www` and
