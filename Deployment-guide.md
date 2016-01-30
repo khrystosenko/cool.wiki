@@ -9,13 +9,13 @@
 2. `git clone git@github.com:khrystosenko/linky.git`
 
 #### Install Python Packages
-1. `cd` to project root `cd cool`
-2. Execute following command: `pip install -r requirements.txt --allow-external mysql-connector-python`
+1. http://stackoverflow.com/questions/27394426/python-pip-install-mysql-connector-python-2-0-1-fails/34763383#34763383
+2. `cd` to project root `cd cool`
+3. Execute following command: `pip install -r requirements.txt`
 
 #### Launch config builder (now available on `your_room` branch ONLY)
-1. http://stackoverflow.com/questions/27394426/python-pip-install-mysql-connector-python-2-0-1-fails/34763383#34763383
-2. In the project root launch following command: `python bin/install.py etc/variables.ini` (you can launch it with `-s` option, then variables with default values will be skipped)
-3. This will generate config files and scripts.
+1. In the project root launch following command: `python bin/install.py etc/variables.ini` (you can launch it with `-s` option, then variables with default values will be skipped)
+2. This will generate config files and scripts.
 
 #### Setup database
 1. `cd` to `<project_root>/db/roomit/`
